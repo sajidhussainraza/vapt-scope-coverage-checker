@@ -1,0 +1,22 @@
+[
+  {
+    "asset": "app.example.com",
+    "criticality": "critical",
+    "tested": true
+  },
+  {
+    "asset": "api.example.com",
+    "criticality": "high",
+    "tested": true
+  },
+  {
+    "asset": "vpn.example.com",
+    "criticality": "critical",
+    "tested": false
+  },
+  {
+    "asset": "blog.example.com",
+    "criticality": "low",
+    "tested": false
+  }
+]
