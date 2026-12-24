@@ -1,0 +1,19 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="vapt-scope-coverage-checker"
+version="1.0.0"
+description="Prove every in-scope asset was actually tested"
+readme="README.md"
+license={text="MIT"}
+authors=[{name="Sajid Hussain Raza", email="info@cyberlegends.org"}]
+requires-python=">=3.9"
+keywords=["vapt", "penetration-testing", "scope", "coverage", "audit", "cybersecurity", "python"]
+
+[project.scripts]
+vapt-scope-coverage-checker="vapt_scope_coverage_checker.cli:main"
+
+[tool.setuptools.packages.find]
+where=["src"]
